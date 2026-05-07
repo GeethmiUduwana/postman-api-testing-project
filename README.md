@@ -144,22 +144,10 @@ This project was developed for **QA Internship preparation** to demonstrate:
 
 ---
 
-# 🔥 CV Line
-
-```text
-Performed API testing using Postman and automated execution using Newman with HTML reporting.
-```
 
 ---
 
-# 🚀 Future Improvements
 
-- Add environment files
-- Add negative test cases
-- Integrate with CI/CD pipelines
-- Add automated GitHub Actions workflow
-
----
 
 # 👩‍💻 Author
 
@@ -169,4 +157,4 @@ QA & Automation Enthusiast | IT Undergraduate
 
 ---
 
-🔥 This project demonstrates practical API testing and automation skills suitable for QA internship portfolios.
+
